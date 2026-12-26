@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modern Online Proof Review & Commenting — concept demo by 92 Logics</title>
+<meta name="description" content="Comment threads on document proofs, approve or request changes, and an AI feedback summary. Concept demo by 92 Logics. Example data only.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-banner" role="note"><strong>Concept:</strong> modernised replacement for a legacy WebForms screen</div>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="./"><span class="logo" aria-hidden="true">📝</span><span>Proof Review <small>concept demo</small></span></a>
+    <div class="tabs" role="tablist" aria-label="Demo screens">
+      <button type="button" role="tab" id="tab-review" aria-controls="review" aria-selected="true" tabindex="0">Proof review</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap page-head">
+    <div>
+      <h1>Online review and commenting, modernised</h1>
+      <p class="lead">Numbered comments pinned on a proof, threaded replies, approve or request changes, and an AI summary of the feedback.</p>
+    </div>
+    <span class="chip" title="All names, numbers and records on this page are made up">Example data</span>
+  </div>
+<section class="wrap panel" role="tabpanel" id="review" aria-labelledby="tab-review" >
+
+<div class="grid split">
+  <div class="card">
+    <div class="page-head"><h2>Proof: Spring brochure, page 2 (v3)</h2><span class="chip">Example data</span></div>
+    <div class="proof" id="proof" aria-label="Example proof page with numbered comment pins">
+      <svg viewBox="0 0 600 420" role="img" aria-label="Placeholder brochure layout with heading, image block and text columns">
+        <rect width="600" height="420" fill="#ffffff"/>
+        <rect x="30" y="28" width="300" height="26" rx="4" fill="#cbd5e1"/>
+        <rect x="30" y="66" width="200" height="12" rx="3" fill="#e2e8f0"/>
+        <rect x="30" y="100" width="250" height="170" rx="6" fill="#dbeafe"/>
+        <circle cx="110" cy="160" r="28" fill="#93c5fd"/>
+        <path d="M40 260 L120 190 L180 240 L230 200 L275 260 Z" fill="#60a5fa"/>
+        <g fill="#e2e8f0"><rect x="310" y="100" width="260" height="10" rx="3"/><rect x="310" y="120" width="240" height="10" rx="3"/><rect x="310" y="140" width="255" height="10" rx="3"/><rect x="310" y="160" width="220" height="10" rx="3"/><rect x="310" y="180" width="250" height="10" rx="3"/><rect x="310" y="200" width="200" height="10" rx="3"/></g>
+        <g fill="#e2e8f0"><rect x="30" y="300" width="540" height="10" rx="3"/><rect x="30" y="320" width="520" height="10" rx="3"/><rect x="30" y="340" width="530" height="10" rx="3"/><rect x="30" y="360" width="400" height="10" rx="3"/></g>
+        <rect x="30" y="388" width="120" height="14" rx="3" fill="#cbd5e1"/>
+      </svg>
+    </div>
+    <form id="cForm" class="row" style="margin-top:.75rem;align-items:flex-end">
+      <div style="flex:1 1 16rem"><label for="newC" style="margin-top:0">Add a comment</label><input id="newC" type="text" placeholder="e.g. Make the heading larger"></div>
+      <button type="submit" class="primary">Post comment</button>
+    </form>
+    <p class="small muted">Tip: select a numbered pin, or a thread on the right, to highlight it.</p>
+  </div>
+  <div class="stack">
+    <div class="card">
+      <div class="page-head"><h2>Comment threads</h2>
+        <div class="row"><button type="button" class="ok small" id="approveBtn">Approve proof</button><button type="button" class="bad small" id="rejectBtn">Request changes</button></div></div>
+      <p id="decision" role="status" class="small"><span class="badge b-warn">Awaiting decision</span></p>
+      <div id="threads"></div>
+    </div>
+    <div class="card ai">
+      <h2><span class="ai-tag">✦ AI summary</span> Feedback summary</h2>
+      <button type="button" class="primary small" id="sumBtn">Summarise feedback</button>
+      <div id="sumOut" aria-live="polite" style="margin-top:.6rem"></div>
+      <p class="ai-note">Simulated by grouping comments with keyword rules (text, images, layout, branding) and listing open items.</p>
+    </div>
+  </div>
+</div>
+
+</section>
+</main>
+<footer class="foot">
+  <p>Concept demo by 92 Logics — <a href="https://www.92logics.com">https://www.92logics.com</a></p>
+  <p class="small">Independent concept with fictional example data. Not affiliated with, and not based on the screens, code or data of, any existing product.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
